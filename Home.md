@@ -13,5 +13,6 @@ For the scan page to function properly you must have a camera on your device.
 
 Use the below QR Code for scanning test data into the application
 
-![TestBarcode](https://user-images.githubusercontent.com/26834341/156960546-a72cbc68-8f08-4ae4-ba76-0759ac807fc6.PNG)
+
+![TestBarcode](https://user-images.githubusercontent.com/26834341/156962831-6bf06474-3ff4-4718-bcaa-c9591c87fc1f.png)
 
