@@ -16,3 +16,5 @@ Use the below QR Code for scanning test data into the application
 
 ![TestBarcode](https://user-images.githubusercontent.com/26834341/156962831-6bf06474-3ff4-4718-bcaa-c9591c87fc1f.png)
 
+_NOTE: you may need to open the image in a separate tab to scan_
+
